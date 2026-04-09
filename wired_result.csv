@@ -1,0 +1,2 @@
+nodes,flows,total_throughput_mbps,avg_throughput_mbps,avg_delay_ms,pdr_pct,drop_pct
+10,1,4.57931e-05,4.57931e-05,5.02293,100,0

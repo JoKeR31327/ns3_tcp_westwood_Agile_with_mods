@@ -1,0 +1,2 @@
+nodes,flows,pps,coverage,total_throughput_mbps,avg_throughput_mbps,avg_delay_ms,pdr_pct,drop_pct,total_energy_j,avg_energy_j
+2,1,100,1,0.841379,0.841379,0.243312,100.000000,0.000000,0.351371,0.175685
